@@ -1,0 +1,68 @@
+const categories = [
+  {
+    id: 1,
+    name: "Fruits",
+    emoji: "🍎",
+    color: "bg-red-50",
+    products: "120+ Products",
+    image: "https://images.unsplash.com/photo-1619566636858-adf3ef46400b?w=400",
+  },
+  {
+    id: 2,
+    name: "Vegetables",
+    emoji: "🥦",
+    color: "bg-green-50",
+    products: "95+ Products",
+    image: "https://images.unsplash.com/photo-1542838132-92c53300491e?w=400",
+  },
+  {
+    id: 3,
+    name: "Dairy",
+    emoji: "🥛",
+    color: "bg-blue-50",
+    products: "60+ Products",
+    image: "https://images.unsplash.com/photo-1550583724-b2692b85b150?w=400",
+  },
+  {
+    id: 4,
+    name: "Bakery",
+    emoji: "🍞",
+    color: "bg-yellow-50",
+    products: "40+ Products",
+    image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=400",
+  },
+  {
+    id: 5,
+    name: "Drinks",
+    emoji: "🥤",
+    color: "bg-cyan-50",
+    products: "75+ Products",
+    image: "https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400",
+  },
+  {
+    id: 6,
+    name: "Snacks",
+    emoji: "🍿",
+    color: "bg-orange-50",
+    products: "110+ Products",
+    image: "https://images.unsplash.com/photo-1621939514649-280e2ee25f60?w=400",
+  },
+  {
+    id: 7,
+    name: "Grocery",
+    emoji: "🍚",
+    color: "bg-purple-50",
+    products: "150+ Products",
+    image: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=400",
+  },
+  {
+    id: 8,
+    name: "Personal Care",
+    emoji: "🧴",
+    color: "bg-pink-50",
+    products: "80+ Products",
+    image: "https://images.unsplash.com/photo-1596755389378-c31d21fd1273?w=400",
+  },
+];
+
+export default categories;
